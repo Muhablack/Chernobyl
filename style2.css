@@ -1,0 +1,52 @@
+body{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: gold;
+}
+
+header{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    padding: 20px;
+}
+
+nav a:hover{
+    background-color: blue;
+    color: rgb(0, 0, 0);
+}
+
+main{
+    padding-top: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+h1, h2, h3{
+    text-align: center;
+}
+
+
+img{
+    width: 700px;
+    margin-left: 300px;
+}
+
+p{
+    font-size: 24px;
+}
+
+div{
+    border: 3px solid gold;
+}
+iframe{
+    width: 100%;
+}
